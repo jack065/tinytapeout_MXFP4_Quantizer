@@ -38,8 +38,8 @@ module tt_um_mxfp4_quant (
   wire blk_commit_rise = blk_commit && !blk_commit_d;
 
   wire       in_sign = uio_in[7];
-  wire [7:0] neg_in  = 8'd0 - uio_in;
-  wire [6:0] in_mag  = (uio_in == 8'h80) ? 7'd127 : (in_sign ? neg_in[6:0] : uio_in[6:0]);
+  wire [6:0] neg_mag = 7'd0 - uio_in[6:0];
+  wire [6:0] in_mag  = (uio_in == 8'h80) ? 7'd127 : (in_sign ? neg_mag : uio_in[6:0]);
 
   reg [2:0] lead_idx;
   reg [1:0] oas_hi2;
