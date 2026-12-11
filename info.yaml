@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        "MXFP4 Block Quantizer"
-  author:       "jack065"
-  discord:      "y0dar"
-  description:  "Zero-buffer two-pass OCP MXFP4 (E8M0 + E2M1) streaming block quantizer"
+  title:        "Adaptive IF4/Midmax Quantizer & Ozaki Slicer"
+  author:       "wong"
+  discord:      ""
+  description:  "Adaptive IF4 (E2M1/INT4) quantizer with Midmax E8M0 scaling and Ozaki 4-bit limb slicer"
   language:     "Verilog"
   clock_hz:     25000000
 
@@ -25,20 +25,20 @@ pinout:
   # Inputs
   ui[0]: "op_mode[0]"
   ui[1]: "op_mode[1]"
-  ui[2]: "cfg_oas"
-  ui[3]: "cfg_rnd"
-  ui[4]: "rsvd_in"
+  ui[2]: "cfg_midmax"
+  ui[3]: "cfg_fmt"
+  ui[4]: "cfg_ozaki"
   ui[5]: "bus_dir"
   ui[6]: "bus_strobe"
   ui[7]: "blk_commit"
 
   # Outputs
-  uo[0]: "q_e2m1[0]"
-  uo[1]: "q_e2m1[1]"
-  uo[2]: "q_e2m1[2]"
-  uo[3]: "q_e2m1[3]"
+  uo[0]: "q_nibble[0]"
+  uo[1]: "q_nibble[1]"
+  uo[2]: "q_nibble[2]"
+  uo[3]: "q_nibble[3]"
   uo[4]: "q_valid"
-  uo[5]: "q_sat"
+  uo[5]: "best_fmt"
   uo[6]: "blk_zero"
   uo[7]: "scale_ready"
 
