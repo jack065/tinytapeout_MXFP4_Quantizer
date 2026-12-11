@@ -1,8 +1,8 @@
 # Tiny Tapeout project information
 project:
   title:        "Adaptive IF4/Midmax Quantizer & Ozaki Slicer"
-  author:       "wong"
-  discord:      ""
+  author:       "jack065"
+  discord:      "y0dar"
   description:  "Adaptive IF4 (E2M1/INT4) quantizer with Midmax E8M0 scaling and Ozaki 4-bit limb slicer"
   language:     "Verilog"
   clock_hz:     25000000
